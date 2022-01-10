@@ -56,18 +56,16 @@ The recOrder dependencies specify a specific version of *pycromanager* which rel
 
 1. You will need to enable port access so that micromanager can communicate with recOrder through the pycromanager bridge. To do so open MM and navigate to *Tools > Options* and check the box that says Run server on port 4827
 
-![run_port](./images/run_port.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/run_port.png)
 
 2. Create a new channel group with whatever name you desire and add find the property *MeadowlarkLcOpenSource-String send to -.* Feel free to add any other relevant properties, but this is the bare minimum needed for calibration. Hit “OK” when finished.
 
-![create_group](./images/create_group.png)
-
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/create_group.png)
 
 
 3. Name each preset “State0”, “State1”, … , “State4” and add the corresponding “state0”, “state1” into the  “*MeadowlarkLcOpenSource-String send to –“* property.
 
-![create_preset](./images/create_preset.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/create_preset.png)
 
- 
 
 4. Once you have completed these steps you are now ready for calibration.
