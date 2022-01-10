@@ -1,7 +1,3 @@
-# recOrder Installation and MicroManager Setup Guide
-
-
-
 ### Installing recOrder software
 
 
