@@ -1,4 +1,4 @@
-### Installing recOrder software
+# Installing recOrder software
 
 
 
@@ -34,7 +34,7 @@ Currently, recOrder has not been released via pip, so we will have to clone the 
 
  
 
-### Installing and Configuring MicroManager
+# Installing and Configuring MicroManager
 
  
 
