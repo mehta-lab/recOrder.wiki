@@ -40,7 +40,7 @@ After pressing “Connect to MM” and choosing a directory (where the calibrati
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/connect_to_mm.png)
 
 
-**Deciding Swing** 
+#### Deciding Swing
 
 Swing can be thought of as the deviation away from a perfectly circular illumination state. The greater the swing, the more elliptical the state becomes, until finally reaching a linear state at *swing = 0.25*. Picking a swing is dependent on the anisotropy of the sample. Typical swing values range from *0.1 to 0.03.* Follow the guidelines below for an ideal swing setting.
 
