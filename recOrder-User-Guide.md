@@ -56,19 +56,19 @@ We recommend using a swing of **0.1**  for most tissue samples and **0.05** for 
 
  
 
-**Illumination Scheme**
+#### Illumination Scheme
 
 The illumination scheme decides which polarization states to calibrate and use. We recommend sticking with the *4-State (Ext, 0, 60, 120)* scheme as it requires one less illumination state than the *5-State* scheme.
 
  
 
-**Use Cropped ROI**
+#### Use Cropped ROI
 
 Calibration should be run on an empty field-of-view or “background” FOV in order to ensure that we are only compensating for the optical effects of the microscope and sample chamber. If you cannot find a fully empty FOV, you can draw a bounding box, or ROI, on the “Live Window” in MicroManager and check the *Use Cropped ROI* box
 
 
 
-**Running Calibration**
+#### Running Calibration
 
 Once the above parameters are set, the user is ready to run the calibration and the button can be pressed.
 
@@ -110,7 +110,7 @@ Once finished, you will get a calibration assessment and an extinction value. Th
 
 
 
-**Load Calibration***
+#### Load Calibration
 
 If a user wants to use a previous calibration to acquire new data, then the "Load Calibration" button can be pressed.  It will direct you to select a *calibration_metadata.txt* file and these settings will be automatically updated in MicroManager.  recOrder will also collect a few images to update the extinction ratio to reflect the current conditions.  Once this has finished, a user can now acquire data as they normally would.  
 
@@ -120,13 +120,13 @@ If a user wants to use a previous calibration to acquire new data, then the "Loa
 
 
 
-**Calculate Extinction**
+#### Calculate Extinction
 
 This is a useful feature to see if the extinction level varies as you move around the sample.  Sometimes there can be local variations present in the sample which can cause slightly different perturbations to the polarization state.  If the extinction level varies dramatically across the sample, it is worthwhile to calibrate and acquire background images as close to the area in which you will be imaging as possible.
 
 
 
-**Capturing Background**
+#### Capturing Background
 
 The next important step in the calibration process. This will later serve in reconstruction to correct for any local and global background anisotropy. 
 
@@ -144,7 +144,7 @@ Choose the name of the folder to which to save your background images (will be p
 
 
 
-**Advanced Tab**
+#### Advanced Tab
 
 The advanced tab gives the user a log output which can be useful for debugging purposes. There is a log level “debugging” which serves as a verbose output. Look here for any hints as to what may have gone wrong during calibration or acquisition.
 
@@ -160,13 +160,13 @@ This acquisition module is designed to take single image volumes for both phase 
 
 
 
-**Save Path**
+#### Save Path
 
 User specifies the directory in which the images will be saved. Needed if the *Save Images* box is checked.
 
 
 
-**Acquisition Settings**
+#### Acquisition Settings
 
 *Z Start, Z End, Z Step* specify the relative z-parameters to use for acquiring an image volume. Values are in the default units of the stage, typically in microns. The center slice will be the current position of the z-stage
 
@@ -194,7 +194,7 @@ User can then choose whether they want to acquire a 2D or 3D Birefringence/Phase
 
 
 
-**Reconstruction Settings** 
+#### Reconstruction Settings 
 
 These settings are solely for reconstructing the acquired image / image volume. The *Phase Only* parameters are only needed for reconstructing phase. The user is also able to specify the use of a GPU for reconstruction (requires CuPy / CudaToolKit) if present, otherwise leave blank.
 
@@ -243,7 +243,7 @@ Examples of Acquiring birefringence data (diatoms) with this snap method are bel
 
 
 
-**Listen For Data**
+#### Listen For Data
 
 This feature allows a user to perform real-time reconstructions of data that is being collected by MicroManager.  Once this button is pressed, recOrder will wait for a MicroManager MDA Acquisition to begin (as initiated by the user through the MicroManager GUI) and as the data is collected, it will perform a birefringence reconstruction and display the live results in the napari window.
 
