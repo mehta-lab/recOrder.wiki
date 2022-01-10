@@ -1,7 +1,3 @@
-# recOrder User Guide
-
-
-
 ### Launching recOrder
 
 1. Open Terminal and activate recOrder environment
