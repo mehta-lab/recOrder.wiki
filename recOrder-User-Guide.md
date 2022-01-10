@@ -37,11 +37,7 @@ More info on the details of the calibration process and use of the plugin can be
 After pressing “Connect to MM” and choosing a directory (where the calibration metadata / background images will be stored), the first step in calibration is to input the illumination wavelength and decide on the swing to use. 
 
 
-
-
-
-
-
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/connect_to_mm.png)
 
 
 **Deciding Swing** 
@@ -78,7 +74,7 @@ Once the above parameters are set, the user is ready to run the calibration and 
 
 
 
-![run_calib](./images/run_calib.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/run_calib.png)
 
 
 
@@ -90,7 +86,7 @@ The plot shows the Intensities over time during the optimization. One way to dia
 
 
 
-![run_calib](./images/ideal_plot.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/ideal_plot.png)
 
  
 
@@ -132,13 +128,17 @@ This is a useful feature to see if the extinction level varies as you move aroun
 
 **Capturing Background**
 
-The next important step in the calibration process. This will later serve in reconstruction to correct for any local and global background anisotropy. ![cap_bg](./images/cap_bg.png)Choose the name of the folder to which to save your background images (will be placed into the save directory chosen at the beginning). Choose the number of images to average, 20 and below is generally good.  The background image results will then be displayed in the napari window.  It is normal to see some level of background retardance and orientation bias-- this can be corrected with the background correction step in reconstruction.  Examples of this display are below.
+The next important step in the calibration process. This will later serve in reconstruction to correct for any local and global background anisotropy. 
+
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/cap_bg.png)
+
+Choose the name of the folder to which to save your background images (will be placed into the save directory chosen at the beginning). Choose the number of images to average, 20 and below is generally good.  The background image results will then be displayed in the napari window.  It is normal to see some level of background retardance and orientation bias-- this can be corrected with the background correction step in reconstruction.  Examples of this display are below.
 
 *NOTE: If you wish the capture multiple background sets, please change the folder name in between captures as specifying the same name will overwrite previous data.*
 
 
 
-![run_calib](./images/bg_example.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/bg_example.png)
 
  
 
@@ -146,7 +146,9 @@ The next important step in the calibration process. This will later serve in rec
 
 **Advanced Tab**
 
-The advanced tab gives the user a log output which can be useful for debugging purposes. There is a log level “debugging” which serves as a verbose output. Look here for any hints as to what may have gone wrong during calibration or acquisition.![advanced](./images/advanced.png)
+The advanced tab gives the user a log output which can be useful for debugging purposes. There is a log level “debugging” which serves as a verbose output. Look here for any hints as to what may have gone wrong during calibration or acquisition.
+
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/advanced.png)
 
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
@@ -168,7 +170,7 @@ User specifies the directory in which the images will be saved. Needed if the *S
 
 *Z Start, Z End, Z Step* specify the relative z-parameters to use for acquiring an image volume. Values are in the default units of the stage, typically in microns. The center slice will be the current position of the z-stage
 
-![acquisition](./images/acquisition.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/acquisition.png)
 
  
 
@@ -196,7 +198,8 @@ User can then choose whether they want to acquire a 2D or 3D Birefringence/Phase
 
 These settings are solely for reconstructing the acquired image / image volume. The *Phase Only* parameters are only needed for reconstructing phase. The user is also able to specify the use of a GPU for reconstruction (requires CuPy / CudaToolKit) if present, otherwise leave blank.
 
-![reconstruct_acq](./images/reconstruct_acq.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/reconstruct_acq.png)
+
 
 Explanation of background correction methods:
 
