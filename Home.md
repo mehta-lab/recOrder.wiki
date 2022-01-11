@@ -4,8 +4,6 @@
 
 </p>
 
-Welcome to the recOrder wiki!
-
 # recOrder
 This package offers a comprehensive pipeline, command line interface, and napari plugins for quantitative label-free microscopy.  An overview of the imaging technique and recOrder features can be seen from a presentation by Cameron Foltz at SPIE ABC in Nov. 2021:
 
