@@ -242,6 +242,7 @@ The acquired data will then be displayed in the Napari window. Note that phase r
 
 Examples of Acquiring birefringence data (diatoms) with this snap method are below:
 
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/acq_diatoms2D.png)
 
 
 ### Listen For Data
