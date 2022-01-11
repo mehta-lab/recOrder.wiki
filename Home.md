@@ -1,7 +1,9 @@
 Welcome to the recOrder wiki!
 
 # recOrder
-This package offers a comprehensive pipeline, command line interface, and napari plugins for quantitative label-free microscopy.
+This package offers a comprehensive pipeline, command line interface, and napari plugins for quantitative label-free microscopy.  An overview of the imaging technique and recOrder features can be seen from a presentation by Cameron Foltz at SPIE ABC in Nov. 2021:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5676199.svg)](https://doi.org/10.5281/zenodo.5676199)
 
 In this repo you will find python tools and UI that allow the user to calibrate microscope hardware, acquire multi-modal data, reconstruct density and anisotropy, and visualize the data.
 
