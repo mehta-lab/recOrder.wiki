@@ -1,6 +1,6 @@
 <p align="center">
 
-<img src="https://github.com/mehta-lab/recOrder/blob/main/docs/images/recOrder_logo.png">
+<img src="https://github.com/mehta-lab/recOrder/blob/main/docs/images/recOrder_logo_web.png" width=50% height=50%>
 
 </p>
 
