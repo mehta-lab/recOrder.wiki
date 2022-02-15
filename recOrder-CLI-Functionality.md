@@ -234,4 +234,27 @@ post_processing:
     shift: [[0, 50, -50]] # up and to the right [0, +y, -x].  Must match length of channels
 ```
 
+# recOrder Data Conversion
+
+This section will allow the user to convert micromanager ome-tif data to ome-zarr data.  OME-zarr format is useful for compression storage and increases the efficiency of reconstruction with access to lazy loading of the data.
+
+## Using the command
+
+The main command for reconstruction is `recOrder.convert` with the following flags:
+
+```
+recOrder.convert
+
+--input [required] (str) path to folder containing micromanager tif files
+--output [required] (str) full path to save the ome-zarr data, i.e. /path/to/Data.zarr
+--data_type [optional] (str) micromananger data-type: ometiff, singlepagetiff
+--replace_pos_names [optional] (bool) True/False whether to replace zarr position names with ones in the user-defined position list in micro-manager metadata. Default is False
+--format_hcs [optional] (bool) if a tiled micromanager dataset, format in ome-zarr HCS format (creates a tiled layout of the positions from metadata). Default is False.
+
+```
+
+
+
+
+
 
