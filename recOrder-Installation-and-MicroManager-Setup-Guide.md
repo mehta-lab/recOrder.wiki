@@ -29,7 +29,7 @@ Currently, recOrder has not been released via pip, so we will have to clone the 
 4. Install the repo as a package:
 
  
-
+>  git checkout calibration_plugin
 >  pip install -e ./recOrder
 
  
