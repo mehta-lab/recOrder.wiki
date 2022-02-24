@@ -41,7 +41,7 @@ Currently, recOrder has not been released via pip, so we will have to clone the 
 
  
 
-recOrder is tested on MicroManager 2.0-gamma (12/12/2021) and beyond. You can find this version as well as newer versions under the MicroManager nightly builds https://micro-manager.org/Micro-Manager_Nightly_Builds .  Windows 10 compiled Meadowlark Device adapters can be found here: https://github.com/mehta-lab/MM_meadowlarkLC_opensource/tree/master/Windows10_Compiled 
+recOrder is tested on MicroManager 2.0 (12/12/2021) and beyond. You can find this version as well as newer versions under the MicroManager nightly builds https://micro-manager.org/Micro-Manager_Nightly_Builds .  Windows 10 compiled Meadowlark Device adapters can be found here: https://github.com/mehta-lab/MM_meadowlarkLC_opensource/tree/master/Windows10_Compiled 
 
  
 
