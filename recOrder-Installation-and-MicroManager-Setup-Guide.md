@@ -30,6 +30,7 @@ Currently, recOrder has not been released via pip, so we will have to clone the 
 
  
 >  git checkout calibration_plugin
+
 >  pip install -e ./recOrder
 
  
