@@ -156,11 +156,18 @@ The advanced tab gives the user a log output which can be useful for debugging p
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/advanced.png)
 
 
+### Example of Successful Calibration
+
+Below is an example of a successful calibration with a reasonable extinction value:
+
+
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/calib_finished.png)
+
+
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 
 # recOrder Acquisition
-
 
 
 This acquisition module is designed to take single image volumes for both phase, birefringence, and fluorescence deconvolution measurements and allows the user to test the outcome of their calibration with small snapshots or volumes. *It should not be used as the main acquisition method for an experiment, please use the Micromanager MDA Acquisition instead.* 
