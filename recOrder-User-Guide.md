@@ -264,3 +264,18 @@ Examples of Acquiring 2D birefringence data (Kidney Tissue) with this snap metho
 This feature allows a user to perform real-time reconstructions of data that is being collected by MicroManager.  Once this button is pressed, recOrder will wait for a MicroManager MDA Acquisition to begin (as initiated by the user through the MicroManager GUI) and as the data is collected, it will perform a birefringence reconstruction and display the live results in the napari window.
 
 *NOTE: This is only valid for an acquisition that is NOT MULTIMODAL and saved as IMAGE STACK FILE.  For this function to work properly the only channels being acquired can be the 4 or 5 polarization states depending on which scheme the user is using.  If there is also a fluorescence channel being acquired, the reconstruction will not be computed correctly. Future updates may correct for this inconvencience*. 
+
+__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+# recOrder Offline Reconstruction.
+
+To use recOrder's offline reconstruction module you will need to switch to the offline mode by clicking the "Switch to Offline" button at the very top.  If you have just opened the plugin then it will start out in the offline mode.  The offline mode is pictured below:
+
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/recOrder_offline.png)
+
+
+This plugin mimics the command line interface reconstruct functionality, but allows the user to enter in the configuration parameters in the GUI itself.  The user is also able to save these parameters to a new config file or load parameters into the app from an existing config file.  
+
+As the data is being reconstructed, it will output the positions as different layers into napari.  This allows the user to see that data as it is being reconstructed and allows for quick interpretation of results.  Please see the workflow tutorial video in the tutorials section
+
