@@ -35,7 +35,9 @@ More info on the details of the calibration process and use of the plugin can be
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5178487.svg)](https://doi.org/10.5281/zenodo.5178487)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5135889.svg)](https://doi.org/10.5281/zenodo.5135889)
 
- 
+Turn on online mode by clicking "Switch To Online" button.
+
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/switch_online.png)
 
 After pressing “Connect to MM” and choosing a directory (where the calibration metadata / background images will be stored), the first step in calibration is to input the illumination wavelength and decide on the swing to use. 
 
@@ -161,7 +163,7 @@ ________________________________________________________________________________
 
 
 
-This acquisition module is designed to take single image volumes for both phase and birefringence measurements and allows the user to test the outcome of their calibration with small snapshots or volumes. *It should not be used as the main acquisition method for an experiment, please use the Micromanager MDA Acquisition instead.* 
+This acquisition module is designed to take single image volumes for both phase, birefringence, and fluorescence deconvolution measurements and allows the user to test the outcome of their calibration with small snapshots or volumes. *It should not be used as the main acquisition method for an experiment, please use the Micromanager MDA Acquisition instead.* 
 
 
 
