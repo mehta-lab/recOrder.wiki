@@ -8,11 +8,15 @@
 
    
 
-2. Launch recOrder with the command
+2. Launch napari with the command
 
    
 
-   > recOrder
+   > napari
+
+
+3. Navigate to Plugins > recOrder: Main Menu
+
 
 
 
