@@ -83,6 +83,12 @@ Install the git version control system git : [link](https://git-scm.com/book/en/
 
 *`recOrder` supports NVIDIA GPU computation through cupy package, please follow [here](https://github.com/cupy/cupy) for installation (check cupy is properly installed by ```import cupy```). To enable gpu processing, set ```use_gpu: True``` when writing the config file for reconstruction.*
 
+## Development Tools
+
+We recommend installing recOrder in editable mode with the command `pip install -e .` command when in the recOrder folder.  Developers may also use QT designer to make edits to the GUI elements.  QT designer download can be found [here](https://build-system.fman.io/qt-designer-download).  The raw .ui file which contains the editable GUI elements in qt designer is found under `./recOrder/plugin/qt_designer/recOrder_calibration_v5.ui`.  You can convert this .ui file to a python file (necessary to run) with the `pyuic5` command:
+
+> pyuic -x /path/to/ui_file.ui -o /path/to/ui_python_file.py
+
 ## License
 Chan Zuckerberg Biohub Software License
 
