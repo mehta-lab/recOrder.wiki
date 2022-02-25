@@ -77,27 +77,6 @@ Install the git version control system git : [link](https://git-scm.com/book/en/
 
 *`recOrder` supports NVIDIA GPU computation through cupy package, please follow [here](https://github.com/cupy/cupy) for installation (check cupy is properly installed by ```import cupy```). To enable gpu processing, set ```use_gpu: True``` when writing the config file for reconstruction.*
 
-## Usage and example
-
-In the following, we demonstrate how to run `recOrder` for reconstruction. <br>
-
-1) In the terminal, switch to the environment with waveorder installed 
->  ```buildoutcfg
->  conda activate <your-environment-name>
->  ```
-
-2) Navigate to the repository folder:
->  ```buildoutcfg
->  cd recOrder/example
->  ```
-
-3) Open `config_example.yml` and modify the parameters to match your dataset:
-
-3) Run reconstruction with the path to your config file
->  ```buildoutcfg
->  recOrder.reconstruct --config <path/to/config>
->  ```
-
 ## License
 Chan Zuckerberg Biohub Software License
 
