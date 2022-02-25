@@ -35,6 +35,8 @@ Currently, recOrder has not been released via pip, so we will have to clone the 
 
 >  pip install -e .
 
+> pip install 'napari[all]'
+
  
 
 # Installing and Configuring MicroManager
