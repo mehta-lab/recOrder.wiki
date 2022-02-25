@@ -1,4 +1,4 @@
 This section contains a video of tutorials on specific workflows of recOrder.  Please use them as reference for calibration, acquisition, and offline reconstruction.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/tutorial_thumbnail.png)](https://drive.google.com/file/d/1tHLHZ_uUnddb3jzXnQUjUiynSDS8XIy2/view?usp=sharing)
 
