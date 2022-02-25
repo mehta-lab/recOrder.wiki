@@ -212,7 +212,7 @@ User can then choose whether they want to acquire a 2D or 3D Birefringence/Phase
 
 These settings are solely for reconstructing the acquired image / image volume. The *Phase Only* parameters are only needed for reconstructing phase. The user is also able to specify the use of a GPU for reconstruction (requires CuPy / CudaToolKit) if present, otherwise leave blank.
 
-![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/reconstruct_acq.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/reconstruct_acq2.png)
 
 
 Explanation of background correction methods:
@@ -234,6 +234,7 @@ Explanation of background correction methods:
 An explanation of phase reconstruction parameters:
 
  
+> <u>*Wavelength (nm):*</u> Wavelength used for illumination or fluorescence collection [list or str] (if using fluorescence deconvolution).
 
 > <u>*Objective NA:*</u> Numerical Aperture of Objective, typically found next to magnification
 
@@ -253,9 +254,9 @@ The acquired data will then be displayed in the Napari window. Note that phase r
 
 
 
-Examples of Acquiring birefringence data (diatoms) with this snap method are below:
+Examples of Acquiring 2D birefringence data (Kidney Tissue) with this snap method are below:
 
-![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/acq_diatoms2D.png)
+![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/acq_finished.png)
 
 
 ### Listen For Data
