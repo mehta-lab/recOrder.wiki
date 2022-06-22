@@ -39,7 +39,7 @@ Create a new channel group and add the property `MeadowlarkLcOpenSource-String s
 
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/create_group.png)
 
-Add 5 presets to this group named `State0`, `State1`, `State2`, `State3`, and `State4` and enter the corresponding preset values to `state0`, `state1`, `state2`, `state3`, `state4` into the `MeadowlarkLcOpenSource-String send to –`* property. 
+Add 5 presets to this group named `State0`, `State1`, `State2`, `State3`, and `State4` and set the corresponding preset values to `state0`, `state1`, `state2`, `state3`, `state4` in the `MeadowlarkLcOpenSource-String send to –`* property. 
 
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/create_preset.png)
 
