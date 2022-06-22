@@ -35,18 +35,20 @@ Before launching `Micromanager`, download these three files (Meadowlark device a
 
 Launch `Micromanager`, open `Devices > Hardware Configuration Wizard...`, and add the `MeadowlarkLcOpenSource` device to your configuration. Confirm your installation by opening `Devices > Device Property Browser...` and confirming that `MeadowlarkLCOpenSource` properties appear. 
 
-2. Create a new channel group with whatever name you desire and add find the property *MeadowlarkLcOpenSource-String send to -.* Feel free to add any other relevant properties, but this is the bare minimum needed for calibration. Hit “OK” when finished.
+Create a new channel group and add the property `MeadowlarkLcOpenSource-String send to -`. 
 
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/create_group.png)
 
-
-3. Name each preset “State0”, “State1”, … , “State4” and add the corresponding “state0”, “state1” into the  “*MeadowlarkLcOpenSource-String send to –“* property.
+Add 5 presets to this group named `State0`, `State1`, `State2`, `State3`, and `State4` and enter the corresponding preset values to `state0`, `state1`, `state2`, `state3`, `state4` into the `MeadowlarkLcOpenSource-String send to –`* property. 
 
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/create_preset.png)
 
-
-1. You will need to enable port access so that micromanager can communicate with recOrder through the pycromanager bridge. To do so open MM and navigate to *Tools > Options* and check the box that says Run server on port 4827
+Finally, enable port access so that micromanager can communicate with recOrder through the `pycromanager` bridge. To do so open MM and navigate to `Tools > Options` and check the box that says `Run server on port 4827`
 
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/run_port.png)
 
-4. Once you have completed these steps you are now ready for calibration.
+# Connect `recOrder` to `Micromanager`
+
+From the `recOrder` window, click the topmost button `Switch to Online`. If you see `Success`, your installation is complete and you can proceed to calibration. 
+
+If you you see `Failed`, check that `Micromanager` is open, check that you've enabled `Run server on port 4827`. If the connection continues to fail, report an issue with you stack trace for support. 
