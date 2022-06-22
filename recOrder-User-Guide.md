@@ -1,34 +1,18 @@
 # Launching recOrder
 
-1. Open Terminal and activate recOrder environment
-
+Open Terminal and activate recOrder environment
+```
+conda activate recOrder
+```
    
-
-   > conda activate recOrder
-
-   
-
-2. Launch napari with the command
-
-   
-
-   > napari
-
-
-3. Navigate to Plugins > recOrder: Main Menu
-
-
-
-
-__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+Launch napari and recOrder with the command
+```
+napari -w recorder-napari
+```
 
 # recOrder Calibration
 
- 
-
 The first step in the QLIPP process is to calibrate the universal polarizer. This process involves generating the polarization states and acquiring a background **on an empty FOV**.  The light path must also be in **Kohler Illumination** in order to ensure uniform illumination of the sample. Steps on Kohler illumination can be found here https://www.microscopyu.com/tutorials/kohler.
-
- 
 
 More info on the details of the calibration process and use of the plugin can be found on Zenodo which were taken from a workshop at the Chan-Zuckerberg Biohub in June 2021.
 
@@ -41,9 +25,7 @@ Turn on online mode by clicking "Switch To Online" button.
 
 After pressing “Connect to MM” and choosing a directory (where the calibration metadata / background images will be stored), the first step in calibration is to input the illumination wavelength and decide on the swing to use. 
 
-
 ![](https://github.com/mehta-lab/recOrder/blob/main/docs/images/connect_to_mm.png)
-
 
 ### Deciding Swing
 
