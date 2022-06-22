@@ -1,59 +1,37 @@
-# Installing recOrder software
+This guide will walk through a complete recOrder installation consisting of:
+1. Installing and launching the latest stable version of `recOrder` via `pip`. 
+2. Installing a compatible version of `MicroManager` and LC device drivers.
+3. Connecting `recOrder` to `MicroManager` via a `pycromanager` connection.
 
+# Install recOrder software
 
+(Optional but recommended) install [anaconda](https://www.anaconda.com/products/distribution) and create a virtual environment  
+```
+conda create -y -n recorder python=3.9
+conda activate recorder
+```
 
-Currently, recOrder has not been released via pip, so we will have to clone the repo and install it manually. If you do not have anaconda installed on your computer please follow the instructions here: https://docs.anaconda.com/anaconda/install/index.html
+Install `napari` and `recOrder`:
+```
+pip install "napari[all]"
+pip install recOrder-napari
+```
 
-1. Open terminal and navigate to the directory to which recOrder will be installed (this is typically the home directory and can be accessed by the command cd ~
-
+Check your installation:
+```
+napari -w recOrder-napari
+```
+should launch napari (may take 15 seconds on a fresh installation) with the recOrder plugin in "Offline" mode. 
  
+# Install and configure MicroManager
 
-2. Clone the recOrder repo:
+Install `Micromanager 2.0` nightly build `20210713` (https://micro-manager.org/Micro-Manager_Nightly_Builds). 
 
- 
+**Note:** We have tested recOrder with `20210713`, but most features will work with newer builds. We recommend testing a minimal installation with `20210713` before testing with a different nightly build or additional device drivers. 
 
->  git clone https://github.com/mehta-lab/recOrder.git
-
- 
-
-3. Create a new conda environment
-
- 
-
-> conda create -n recOrder python=3.7
-
-> conda activate recOrder
-
- 
-
-4. Install the repo as a package:
-
-
-> cd recOrder
-
->  git checkout calibration_plugin
-
->  pip install -e .
-
-> pip install 'napari[all]'
-
- 
-
-# Installing and Configuring MicroManager
-
- 
-
-recOrder is tested on MicroManager 2.0 (12/12/2021) and beyond. You can find this version as well as newer versions under the MicroManager nightly builds https://micro-manager.org/Micro-Manager_Nightly_Builds .  Windows 10 compiled Meadowlark Device adapters can be found here: https://github.com/mehta-lab/MM_meadowlarkLC_opensource/tree/master/Windows10_Compiled 
-
- 
-
-**This section assumes the user has installed the Meadowlark device adapter and has generated a proper startup configuration.  Please reach out to the corresponding author for details on how to get the device adapter**
-
- 
+Download these three files (Windows  and place them into your Micromanager (Meadowlark Device adapter and install the Meadowlark Device Windows 10 compiled Meadowlark Device adapters can be found here: https://github.com/mehta-lab/MM_meadowlarkLC_opensource/tree/master/Windows10_Compiled 
 
 The recOrder dependencies specify a specific version of *pycromanager* which relates to this MicroManager version. If you wish to use the latest version, please download from the MicroManager Website and install the latest version of pycromanager (pip install pycromanager)
-
- 
 
 1. You will need to enable port access so that micromanager can communicate with recOrder through the pycromanager bridge. To do so open MM and navigate to *Tools > Options* and check the box that says Run server on port 4827
 
