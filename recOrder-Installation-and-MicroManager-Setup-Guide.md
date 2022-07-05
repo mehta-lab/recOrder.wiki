@@ -9,8 +9,8 @@ Before you start you will need a machine with Windows 10, a Meadowlark DS5020 co
 
 (Optional but recommended) install [anaconda](https://www.anaconda.com/products/distribution) and create a virtual environment  
 ```
-conda create -y -n recorder python=3.9
-conda activate recorder
+conda create -y -n recOrder python=3.9
+conda activate recOrder
 ```
 
 Install `napari` and `recOrder`:
